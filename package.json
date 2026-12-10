@@ -4,6 +4,9 @@
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "build": "tsc",
     "rollout": "npm run build && npm publish --access public"
@@ -21,13 +24,13 @@
     "access": "public"
   },
   "dependencies": {
-    "jose": "^6.2.3",
-    "typescript": "^5.8.2"
+    "jose": "^6.2.19"
   },
   "devDependencies": {
-    "adminforth": "^4.7.3",
-    "semantic-release": "^24.2.1",
-    "semantic-release-slack-bot": "^4.0.2"
+    "adminforth": "^4.28.3",
+    "semantic-release": "^25.0.9",
+    "semantic-release-slack-bot": "^4.0.2",
+    "typescript": "^7.0.2"
   },
   "peerDependencies": {
     "adminforth": "^4.7.3"
