@@ -7,9 +7,9 @@
   "engines": {
     "node": ">=22"
   },
+  "files": ["dist"],
   "scripts": {
-    "build": "tsc",
-    "rollout": "npm run build && npm publish --access public"
+    "build": "tsc"
   },
   "keywords": [],
   "author": "DevForth (https://devforth.io)",
@@ -22,9 +22,6 @@
   "homepage": "https://adminforth.dev/docs/tutorial/Adapters/oauth2-adapters/#twitch-oauth-adapter",
   "publishConfig": {
     "access": "public"
-  },
-  "dependencies": {
-    "jose": "^6.2.19"
   },
   "devDependencies": {
     "adminforth": "^4.28.3",
