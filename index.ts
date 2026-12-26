@@ -61,7 +61,7 @@ export default class AdminForthAdapterTwitchOauth2 implements OAuth2Adapter {
     const userData = await userRes.json();
     const user = userData.data?.[0];
 
-    if (!user || !user.email) {
+    if (!user) {
       throw new Error("Failed to get user email from Twitch");
     }
 
